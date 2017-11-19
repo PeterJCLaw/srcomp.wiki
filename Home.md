@@ -14,7 +14,7 @@ See the [dummy-comp](https://studentrobotics.org/cgit/comp/dummy-comp.git) repo 
 The following the main components of the system.
 For further details on each of them, see their respective READMEs.
 
-Issues with any part of the system are reported on this trac instance, using the [suite" SRComp suite](https://www.studentrobotics.org/trac/query/"status=!closed&component=SRComp) component.
+Issues with any part of the system are reported on Student Robotics' trac instance, using the [SRComp suite](https://www.studentrobotics.org/trac/query?status=!closed&component=SRComp suite) component.
 
 ## Deployment
 
