@@ -13,30 +13,30 @@ On Heroku we hosted copies of:
 ## Main server (saffron)
 Saffron will hosted:
 * The public HTTP API
- - The live compstate for the API (`/srv/comp-api/compstate`)
- - The reference compstate for the API (`/home/srcomp/compstate.git`)
+   - The live compstate for the API (`/srv/comp-api/compstate`)
+   - The reference compstate for the API (`/home/srcomp/compstate.git`)
 * The website, in competition mode, which includes:
- - A customised home-page
- - A [match schedule](https://studentrobotics.org/comp/schedule)
- - A [knockout diagram](https://studentrobotics.org/comp/knockout)
- - A [league leaderboard](https://studentrobotics.org/comp/league)
- - A page detailing the [points earned in each game](https://studentrobotics.org/comp/points)
- - A page for [teams](https://studentrobotics.org/comp/team) to find out useful information just about themselves
+   - A customised home-page
+   - A [match schedule](https://studentrobotics.org/comp/schedule)
+   - A [knockout diagram](https://studentrobotics.org/comp/knockout)
+   - A [league leaderboard](https://studentrobotics.org/comp/league)
+   - A page detailing the [points earned in each game](https://studentrobotics.org/comp/points)
+   - A page for [teams](https://studentrobotics.org/comp/team) to find out useful information just about themselves
 
 ## Venue server (compbox)
 [Compbox](https://studentrobotics.org/cgit/comp/srcomp-puppet.git) hosted:
 * The internal HTTP API
- - The live compstate for the API (`/srv/state`)
- - The reference compstate for the API (`/home/srcomp/compstate.git`)
+   - The live compstate for the API (`/srv/state`)
+   - The reference compstate for the API (`/home/srcomp/compstate.git`)
 * The competition state stream
 * The arena, shepherding and venue screens
 * An instance of the system monitoring page, which checks:
- - internet uplink
- - compbox stream and API being up
- - saffron API being up
- - IDE (hosted on saffron) being up
- - compbox state and saffron state being in sync
- - heroku stream being up
+   - internet uplink
+   - compbox stream and API being up
+   - saffron API being up
+   - IDE (hosted on saffron) being up
+   - compbox state and saffron state being in sync
+   - heroku stream being up
 
 This was a raspberry Pi 3 which Peter configured ahead of the competition.
 
@@ -86,7 +86,7 @@ The other 2 SR owned screens were used for the shepherding/staging screens (on d
 - Competition box: VM image running on one of the router boxes
 - 1 comp-ops workstation (Peter on his laptop)
 - 2 score entry workstations:
- - 1 was Tom on his laptop
- - 1 was a laptop hired from ITR (which was sent to Peter ahead of the competition for setting up)
+  - 1 was Tom on his laptop
+  - 1 was a laptop hired from ITR (which was sent to Peter ahead of the competition for setting up)
 
 Total pis required: 12
