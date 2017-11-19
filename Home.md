@@ -27,7 +27,9 @@ While this updates the content of the state repo, it does not cause SRComp HTTP 
 The HTTP layer will instead only reload its data when the modification time of the `.update-pls` file within root of the state repo.
 Typically this is changed by manually `touch`ing the file.
 
-Details of the deployment for the 2016 competition can be found at [2016/SRCompDeployment](https://studentrobotics.org/trac/wiki/2016/SRCompDeployment).
+Details of previous deployments can be found at:
+ * [[SR2016-Deployment]]
+ * [[SR2017-Deployment]]
 
 ### SRComp Puppet
 
