@@ -50,7 +50,7 @@ This is implemented by the [srcomp-cli](https://studentrobotics.org/cgit/comp/sr
 Kiosk screens as follows:
 
  * 1 on each arena start corner (4 per arena)
- * 1 shepherding screen, in the staging area (TODO: confirm with Elisabeth that the top-floor shepherds don't need a screen)
+ * 1 shepherding screen, in the staging area
  * 1 staging screen, also in the staging area
  * 2 large 'outside' displays showing a rotating informational display, including:
    * Knockout diagram
