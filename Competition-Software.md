@@ -13,7 +13,7 @@ In the past, this has been called `compd`, but we're moving away from this, as t
 For [SR2013](https://studentrobotics.org/trac/wiki/2013), we ended up using [poltergeist.git](https://studentrobotics.org/cgit/comp/poltergeist.git) as the core piece, which, despite still being developed on the day before, was possibly the most ready piece of competition software we've had, and now provides a solid core we can build upon.
 
 These requirements have previously been discussed in the thread [Competition Software](https://groups.google.com/d/msg/srobo/7aAN0SFKJI4/TIf9rRd5HdsJ), and others linked inline below.
-As of 2016 they fall under the remit of the '_Competition Software Coordinator_', with many of the aims being prescribed by the [ops-manual](https://bitbucket.org/srobo/ops-manual).
+As of 2016 they fall under the remit of the **Competition Software Coordinator**, with many of the aims being prescribed by the [ops-manual](https://bitbucket.org/srobo/ops-manual).
 
 From [SR2014](https://studentrobotics.org/trac/wiki/2014), we have used the [SRComp suite](https://studentrobotics.org/trac/wiki/SRComp) of systems.
 This provided most of the requirements this page detailed ([at the time](https://studentrobotics.org/trac/wiki/Competition/Software?version=16)), and showed issues in the specifications.
@@ -61,7 +61,7 @@ This list is not expected to form a single piece of software, rather it should f
  * The schedule may be balanced such that a chunk of matches can be dropped due to a time constraint without biasing the league.
  * The output may be reproducible. (This makes debugging easier.)
  * Each team's appearances must be well distributed across all zones and arenas.  (It may be that there are subtle advantages or disadvantages to being in one particular location.)
- * '_Currently Being Discussed [on the list](https://groups.google.com/group/srobo/browse_thread/thread/eda00dd1214a248e)_' Matches must be scheduled in [rounds](http://www.idleloop.com/matchmaker/).  A round is a block of matches that contains all teams exactly once.
+ * **Currently Being Discussed [on the list](https://groups.google.com/group/srobo/browse_thread/thread/eda00dd1214a248e)** Matches must be scheduled in [rounds](http://www.idleloop.com/matchmaker/).  A round is a block of matches that contains all teams exactly once.
 
 For 2014-2016 schedules based on those from 2014 have been used.
 These are currently stored at https://github.com/PeterJCLaw/srobo-schedules.
