@@ -1,4 +1,3 @@
-
 # Competition Software
 
 At the competition, we like to have various bits of software to help us run things.
@@ -21,19 +20,24 @@ This provided most of the requirements this page detailed ([at the time](https:/
 
 ## Definition of terms
 
- publicly visible:: Visible to anyone that happens to want to see it, presented in a manner that is easy to consume.
-                    In general, this means that the data should be available on [our website](https://studentrobotics.org/).
+* **publicly visible**:
+    Visible to anyone that happens to want to see it, presented in a manner that is easy to consume.
+    In general, this means that the data should be available on [our website](https://studentrobotics.org/).
 
- game score:: Points earned from either actions or state of game-play in a given match, also a total of all such points earned.
-               These are calculated based on the rules of the game for the year.
+* **game score**:
+    Points earned from either actions or state of game-play in a given match, also a total of all such points earned.
+    These are calculated based on the rules of the game for the year.
 
- league points:: Points earned from the ranked position earned in a league match, also a total of all such points earned.
-                 These are calculated based on the objective of keeping all matches worth the same total points.
-                 The calculation method is in the rules, and an implementation exists at [ranker.git](https://studentrobotics.org/cgit/comp/ranker.git).
+* **league points**:
+    Points earned from the ranked position earned in a league match, also a total of all such points earned.
+    These are calculated based on the objective of keeping all matches worth the same total points.
+    The calculation method is in the rules, and an implementation exists at [ranker.git](https://studentrobotics.org/cgit/comp/ranker.git).
 
- shepherds:: People who fetch teams for their upcoming matches.
+* **shepherds**:
+    People who fetch teams for their upcoming matches.
 
- shepherding area:: An area within the venue which a given shepherd is responsible for.
+* **shepherding area**:
+    An area within the venue which a given shepherd is responsible for.
 
 # Features
 
