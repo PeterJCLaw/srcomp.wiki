@@ -1,7 +1,7 @@
 
 # SRComp
 
-_SRComp_ is the family of [competition software](./Competition-Software) originally created for the [SR2014](https://studentrobotics.org/trac/wiki/2014) competition, and subsequently improved and used in the [SR2015](https://studentrobotics.org/trac/wiki/2015) and [SR2016](https://studentrobotics.org/trac/wiki/2016) competitions.
+_SRComp_ is the family of [competition software](./Competition-Software) originally created for the [SR2014](https://studentrobotics.org/trac/wiki/2014) competition, and subsequently improved and used in the [SR2015](https://studentrobotics.org/trac/wiki/2015), [SR2016](https://studentrobotics.org/trac/wiki/2016) and [SR2017](https://studentrobotics.org/trac/wiki/2017) competitions.
 The name also refers to the core python APIs and repo which contain most of the logic.
 It is the fifth attempt to create such software.
 
