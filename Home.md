@@ -18,7 +18,7 @@ Issues with any part of the system are reported on Student Robotics' trac instan
 
 ## Deployment
 
-When deployed (via the [comp-api](https://studentrobotics.org/cgit/server/puppet.git/tree/master/modules/www/manifests/comp-api.pp) puppet manifest), SRComp HTTP is run as a WSGI module within apache.
+When deployed (via the [comp-api](https://studentrobotics.org/cgit/server/puppet.git/tree/modules/www/manifests/comp-api.pp) puppet manifest), SRComp HTTP is run as a WSGI module within apache.
 This presents the world with a consistent REST interface to the available data.
 
 This deployment requires a local clone of the state repo, which is configured (by the same puppet manifest) to automatically pull down changes from its canonical remote.
