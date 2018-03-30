@@ -75,17 +75,17 @@ Most clients are expected to use this to get their information about the competi
 
 [srcomp-cli.git](https://studentrobotics.org/cgit/comp/srcomp-cli.git) provides a collection of command-line tools for operating on or showing data from compstate repos.
 
-## SRWeb pages
+## Website pages
 
-[srweb.git](https://studentrobotics.org/cgit/srweb.git)
+[competition-website.git](https://github.org/PeterJCLaw/competition-website.git)
 
-To display information about the competition state to competitors and the general public over the competition weekend, there are a number of special pages on the website.
+To display information about the competition state to competitors and the general public over the competition weekend, there are a number of special web pages.
 
-These are primarily present in the [comp](https://studentrobotics.org/cgit/srweb.git/tree/content/en/comp) folder, but there are also some modifications to the front page.
+There are two parts to these pages:
+ 1. a collection of pages which assume that they sit in the `/comp/` url of the host website
+ 2. a replacement for the site's homepage (`/`)
 
 Both of these are implemented as interactive [https://angularjs.org/ AngularJS] single-page applications on top of the HTTP API.
-
-The modifications to the front page are enabled by setting the [COMPETITION_MODE](https://studentrobotics.org/cgit/srweb.git/tree/config.inc.php#n38) constant, which should be done in your [local.config.inc.php](https://studentrobotics.org/cgit/srweb.git/tree/config.inc.php#n5).
 
 ## SRComp Stream
 
