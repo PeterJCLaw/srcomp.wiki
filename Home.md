@@ -33,19 +33,19 @@ Details of previous deployments can be found at:
 
 ### SRComp Puppet
 
-[srcomp-puppet.git](https://github.com/PeterJCLaw/srcomp-puppet.git) provides a puppet configuration suitable for creating the central "compbox" at the competition.
+[srcomp-puppet.git](https://github.com/PeterJCLaw/srcomp-puppet) provides a puppet configuration suitable for creating the central "compbox" at the competition.
 A `Vagrantfile` is provided to simplify both development and deployment.
 
 ### SRComp Kiosk
 
-[srcomp-kiosk.git](https://github.com/PeterJCLaw/srcomp-kiosk.git) provides a puppet configuration suitable for provisioning any of the Raspberry Pi based screens at the competition.
-See the [INSTALL.md](https://github.com/PeterJCLaw/srcomp-kiosk.git/tree/master/INSTALL.md) file for setup instructions, including how to bootstrap the Pis.
+[srcomp-kiosk.git](https://github.com/PeterJCLaw/srcomp-kiosk) provides a puppet configuration suitable for provisioning any of the Raspberry Pi based screens at the competition.
+See the [INSTALL.md](https://github.com/PeterJCLaw/srcomp-kiosk/tree/master/INSTALL.md) file for setup instructions, including how to bootstrap the Pis.
 
 ## SRComp (core)
 
 [!["Build](https://travis-ci.org/PeterJCLaw/srcomp.png?branch=master)](https://travis-ci.org/PeterJCLaw/srcomp)
 [!["Docs](https://readthedocs.org/projects/srcomp/badge/?version=latest)](https://srcomp.readthedocs.io/)
-[srcomp.git](https://github.com/PeterJCLaw/srcomp.git)
+[srcomp.git](https://github.com/PeterJCLaw/srcomp)
 
 This repository provides a Python API to accessing information about the state of the competition.
 It also includes some utilities for operating on compstate repos.
@@ -69,15 +69,15 @@ Most clients are expected to use this to get their information about the competi
 
 ## SRComp Dev
 
-[srcomp-dev.git](https://github.com/PeterJCLaw/srcomp-dev.git) provides a development wrapper around the above HTTP application as well as including most of http clients via submodules.
+[srcomp-dev.git](https://github.com/PeterJCLaw/srcomp-dev) provides a development wrapper around the above HTTP application as well as including most of http clients via submodules.
 
 ## SRComp CLI
 
-[srcomp-cli.git](https://github.com/PeterJCLaw/srcomp-cli.git) provides a collection of command-line tools for operating on or showing data from compstate repos.
+[srcomp-cli.git](https://github.com/PeterJCLaw/srcomp-cli) provides a collection of command-line tools for operating on or showing data from compstate repos.
 
 ## Website pages
 
-[competition-website.git](https://github.org/PeterJCLaw/competition-website.git)
+[competition-website.git](https://github.org/PeterJCLaw/competition-website)
 
 To display information about the competition state to competitors and the general public over the competition weekend, there are a number of special web pages.
 
@@ -89,13 +89,13 @@ Both of these are implemented as interactive [https://angularjs.org/ AngularJS] 
 
 ## SRComp Stream
 
-[srcomp-stream.git](https://github.com/PeterJCLaw/srcomp-stream.git)
+[srcomp-stream.git](https://github.com/PeterJCLaw/srcomp-stream)
 
 A node.js service which polls the HTTP API for changes and issues events based on any detected.
 
 ## SRComp Screens
 
-[srcomp-screens.git](https://github.com/PeterJCLaw/srcomp-screens.git)
+[srcomp-screens.git](https://github.com/PeterJCLaw/srcomp-screens)
 
 This repository contains the following screens:
 
@@ -104,4 +104,4 @@ This repository contains the following screens:
  * The `shepherding.html` screen is used by the shepherds and contains information about the current and upcoming matches so the teams can be located in time. This replaced the previous [srcomp-shepherding.git](https://studentrobotics.org/cgit/srcomp-shepherding.git) in 2015.
  * The `staging.html` screen is used by the shepherds and contains information about the current and upcoming matches so the teams can be placed in the right arenas.
 
-These are implemented using a lightweight [SR JavaScript library](https://github.com/PeterJCLaw/srcomp-screens.git/tree/master/scripts/srobo.js) which interfaces with the HTTP API.
+These are implemented using a lightweight [SR JavaScript library](https://github.com/PeterJCLaw/srcomp-screens/tree/master/scripts/srobo.js) which interfaces with the HTTP API.
