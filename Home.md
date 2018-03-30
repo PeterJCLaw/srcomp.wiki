@@ -9,7 +9,7 @@ SRComp is highly modular, with each of its components addressing a specific need
 
 Information about the competition is stored in a _compstate_ repo.
 This includes all the core data about the competition, from when the matches are to what the scores of a given match were.
-See the [dummy-comp](https://github.com/PeterJCLaw/dummy-comp.git) repo for an example.
+See the [dummy-comp](https://github.com/PeterJCLaw/dummy-comp) repo for an example.
 
 The following the main components of the system.
 For further details on each of them, see their respective READMEs.
@@ -60,7 +60,7 @@ comp = SRComp('/path/to/compstate')
 
 [!["Build](https://travis-ci.org/PeterJCLaw/srcomp-http.png?branch=master)](https://travis-ci.org/PeterJCLaw/srcomp-http)
 [!["Docs](https://readthedocs.org/projects/srcomp-http/badge/?version=latest)](https://srcomp-http.readthedocs.io/)
-[srcomp-http.git](https://github.com/PeterJCLaw/srcomp-http.git)
+[srcomp-http.git](https://github.com/PeterJCLaw/srcomp-http)
 
 This repository provides a JSON API to accessing information about the state of the competition.
 It is a lightweight [http://flask.pocoo.org/ Flask] application which wraps the SRComp core.
