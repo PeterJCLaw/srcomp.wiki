@@ -33,7 +33,11 @@ Details of previous deployments can be found at:
 
 ### SRComp Puppet
 
-[srcomp-puppet.git](https://github.com/PeterJCLaw/srcomp-puppet) provides a puppet configuration suitable for creating the central "compbox" at the competition.
+[srcomp-puppet.git](https://github.com/PeterJCLaw/srcomp-puppet) provides a
+puppet configuration suitable for creating the central "compbox" at the
+competition event. The "compbox" hosts all the SRComp related services needed to
+run the competition.
+
 A `Vagrantfile` is provided to simplify both development and deployment.
 
 ### SRComp Kiosk
