@@ -38,7 +38,7 @@ A `Vagrantfile` is provided to simplify both development and deployment.
 
 ### SRComp Kiosk
 
-[srcomp-kiosk.git](https://github.com/PeterJCLaw/srcomp-kiosk) provides a puppet configuration suitable for provisioning any of the Raspberry Pi based screens at the competition.
+[srcomp-kiosk.git](https://github.com/PeterJCLaw/srcomp-kiosk) provides a puppet configuration suitable for provisioning any of the Raspberry Pi based [screens](#srcomp-screens) at the competition.
 See the [INSTALL.md](https://github.com/PeterJCLaw/srcomp-kiosk/tree/master/INSTALL.md) file for setup instructions, including how to bootstrap the Pis.
 
 ## SRComp (core)
