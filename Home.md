@@ -124,6 +124,17 @@ A `Vagrantfile` is provided to simplify both development and deployment.
 [srcomp-kiosk.git](https://github.com/PeterJCLaw/srcomp-kiosk) provides a puppet configuration suitable for provisioning any of the Raspberry Pi based [screens](#srcomp-screens) at the competition.
 See the [INSTALL.md](https://github.com/PeterJCLaw/srcomp-kiosk/tree/master/INSTALL.md) file for setup instructions, including how to bootstrap the Pis.
 
+## Ranker
+
+[!["Build](https://travis-ci.org/PeterJCLaw/ranker.png?branch=master)](https://travis-ci.org/PeterJCLaw/ranker)
+[!["Docs](https://readthedocs.org/projects/ranker/badge/?version=latest)](https://ranker.readthedocs.io/)
+[ranker.git](https://github.com/PeterJCLaw/ranker)
+
+The ranker provides a generalised mechanism for ranking the participants results
+of an arbitrary game and awarding normalised points. It supports
+disqualifications and allows for ties and is used for calculating league points
+and in determining progression in knockouts.
+
 ## SRComp (core)
 
 [!["Build](https://travis-ci.org/PeterJCLaw/srcomp.png?branch=master)](https://travis-ci.org/PeterJCLaw/srcomp)
