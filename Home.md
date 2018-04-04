@@ -188,3 +188,12 @@ This repository contains the following screens:
  * The `staging.html` screen is used by the shepherds and contains information about the current and upcoming matches so the teams can be placed in the right arenas.
 
 These are implemented using a lightweight [SR JavaScript library](https://github.com/PeterJCLaw/srcomp-screens/tree/master/scripts/srobo.js) which interfaces with the HTTP API.
+
+## SRComp Scorer
+
+[srcomp-scorer.git](https://github.com/PeterJCLaw/srcomp-scorer)
+
+A [flask](http://flask.pocoo.org/) application which manages score entry into
+the compstate. It ensures that scores are entered into the proper format as well
+as validating that the submitted scores pass validation by the compstate's
+scorer.
