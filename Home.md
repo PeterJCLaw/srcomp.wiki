@@ -136,3 +136,12 @@ Details of previous deployments can be found at:
  * [[SR2017-Deployment]]
 
 [comp-api-puppet]: https://studentrobotics.org/cgit/server/puppet.git/tree/modules/www/manifests/comp-api.pp
+
+## Usage
+
+SRComp aims to provide information in a format which is generally consumable by
+those at an event, without them needing to have any understanding of the system.
+
+For those operating SRComp at an event, it aims to be easy to use and simple to
+debug. [[Common-Operations]] outlines the main things which will be needed at
+any competition event.
