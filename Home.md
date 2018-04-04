@@ -61,17 +61,18 @@ plan of matches, yet they must both agree on which teams were expected to be in
 the match in order for the state to be valid.
 
 Python clients can inspect a compstate using the [`sr.comp` package][srcomp-docs]
-which is provided by the main `srcomp` repository. This both ensures that the
-compstate is valid before yielding any information and presents the canonical
-view of the state of the competition. As well as being more convenient to work
-with, the presented view includes calculated data, such as the winners of
-matches and the resulting league points or knockout progression.
+which is provided by the main [`srcomp`](#srcomp-core) repository. This both
+ensures that the compstate is valid before yielding any information and presents
+the canonical view of the state of the competition. As well as being more
+convenient to work with, the presented view includes calculated data, such as
+the winners of matches and the resulting league points or knockout progression.
 
-Other clients are encouraged to use the HTTP API provided by the `srcomp-http`
-repository. In the expected deployment scenario a copy of the HTTP API will be
-hosted on a central machine (a "compbox") within the venue as well as on an
-external server. This ensures easy access to the HTTP API for both local and
-external clients without requiring a reliable internet connection to the venue.
+Other clients are encouraged to use the [HTTP API](#srcomp-http) provided by the
+`srcomp-http` repository. In the expected deployment scenario a copy of the HTTP
+API will be hosted on a central machine (a "compbox") within the venue as well
+as on an external server. This ensures easy access to the HTTP API for both
+local and external clients without requiring a reliable internet connection to
+the venue.
 
 An overview of the individual components follow, though their READMEs contain
 more comprehensive summaries.
