@@ -64,7 +64,7 @@ match. Similarly, the scores for a given match are stored separately from the
 plan of matches, yet they must both agree on which teams were expected to be in
 the match in order for the state to be valid.
 
-### Data access
+### Information access
 
 Python clients can inspect a compstate using the [`sr.comp` package][srcomp-docs]
 which is provided by the main [`srcomp`][srcomp-core-overview] repository. This
