@@ -44,6 +44,8 @@ smaller, events.
 SRComp is highly modular, with each of its components addressing a specific need
 and occupying its own git repository.
 
+### Compstate repositories
+
 Information about the competition is stored in a _compstate_ repo. This includes
 all the core data about the competition, from when the matches are to what the
 scores of a given match were. See the
@@ -62,6 +64,8 @@ match. Similarly, the scores for a given match are stored separately from the
 plan of matches, yet they must both agree on which teams were expected to be in
 the match in order for the state to be valid.
 
+### Data access
+
 Python clients can inspect a compstate using the [`sr.comp` package][srcomp-docs]
 which is provided by the main [`srcomp`][srcomp-core-overview] repository. This
 both ensures that the compstate is valid before yielding any information and
@@ -76,6 +80,8 @@ copy of the HTTP API will be hosted on a central machine (a "compbox") within
 the venue as well as on an external server. This ensures easy access to the HTTP
 API for both local and external clients without requiring a reliable internet
 connection to the venue.
+
+### Component summary
 
 The remainder of the SRComp suite builds on top of these two parts:
  * [SRComp scorer][srcomp-scorer-overview] provides a UI for score entry
