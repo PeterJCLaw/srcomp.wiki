@@ -56,7 +56,7 @@ This is largely as the data in the compstate is in a fairly raw form, though it
 also contains a substantial amount of coupling between files. As a couple of
 examples: the compstate store the game points scored for each match, but doesn't
 include the normalisation of those scores nor an explicit record of who won the
-match. Relatedly, the scores for a given match are stored separately from the
+match. Similarly, the scores for a given match are stored separately from the
 plan of matches, yet they must both agree on which teams were expected to be in
 the match in order for the state to be valid.
 
