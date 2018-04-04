@@ -1,9 +1,43 @@
 
 # SRComp
 
-_SRComp_ is the family of [competition software](./Competition-Software) originally created for the [SR2014](https://studentrobotics.org/trac/wiki/2014) competition, and subsequently improved and used in the [SR2015](https://studentrobotics.org/trac/wiki/2015), [SR2016](https://studentrobotics.org/trac/wiki/2016) and [SR2017](https://studentrobotics.org/trac/wiki/2017) competitions.
-The name also refers to the core python APIs and repo which contain most of the logic.
-It is the fifth attempt to create such software.
+_SRComp_ is a suite of software for running competition events. It aims to
+record the entire state of the competition in a single place and provide tooling
+for working with that data in a consistent and reproducible manner.
+
+SRComp assumes:
+ * that you have a league section and/or a knockout section; if you have both
+   then the league comes first and seeds the knockout
+ * that you can generate fair match plan (i.e: who plays who in which match)
+   yourself (though it does provide some tooling to _check_ that a plan is fair)
+
+SRComp includes support for:
+ * generating match schedules from match plans, by incorporating both time to
+   reset arenas between matches as well as planned and unexpected delays
+ * games with multiple participants, with graceful handling of no-shows and
+   disqualifications
+ * normalising per-game scores to allocate league scores and/or determine
+   knockout progression
+ * resolving ties
+ * concurrent arenas, though with the caveat that games in multiple arenas start
+   at the same time and are of the same length
+ * "shepherds"; people who fetch participants before their matches
+ * large-screen displays of information for shepherds
+ * large-screen displays of information for the audience
+ * web pages with information for an external audience
+ * web pages with information for competitors
+
+A more complete overview of the project's original requirements is available at
+[competition software](./Competition-Software).
+
+## History
+
+SRComp was created for [Student Robotics](https://studentrobotics.org)' 2014
+competition, and was subsequently improved upon and used in the following three
+years. It has also been used for a number of other similar, though usually
+smaller, events.
+
+## Structure
 
 SRComp is highly modular, with each of its components addressing a specific need and occupying its own git repository.
 
