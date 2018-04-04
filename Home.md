@@ -74,6 +74,21 @@ as on an external server. This ensures easy access to the HTTP API for both
 local and external clients without requiring a reliable internet connection to
 the venue.
 
+The remainder of the SRComp suite builds on top of these two parts:
+ * [SRComp scorer](#srcomp-scorer) provides a UI for score entry
+ * [SRComp CLI](#srcomp-cli) provides command line tools for those handling
+   match operations
+ * [SRComp puppet](#srcomp-puppet) provides deployment of a compbox, which includes:
+    * [HTTP API](#srcomp-http)
+    * [SRComp stream](#srcomp-stream) provides an event stream by wrapping the
+      HTTP API with polling
+    * [SRComp screens](#srcomp-screens) provides web pages suitable for as
+      in-venue full-screen information displays
+ * [SRComp kiosk](#srcomp-kiosk) provides deployment of clients (typically
+   Raspberry Pis) pointed at SRComp screens
+ * [Website pages](#website-pages) provides a mini-site of pages suitable for
+   integrating into an existing public website for the event
+
 An overview of the individual components follow, though their READMEs contain
 more comprehensive summaries.
 
