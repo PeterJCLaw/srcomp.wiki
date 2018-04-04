@@ -118,8 +118,9 @@ more comprehensive summaries.
 
 ## Deployment
 
-When deployed (via the [comp-api][comp-api-puppet] puppet manifest), SRComp HTTP is run as a WSGI module within apache.
-This presents the world with a consistent REST interface to the available data.
+When deployed (via the [comp-api][comp-api-puppet] puppet manifest), SRComp HTTP
+is run as a WSGI module within apache. This presents the world with a consistent
+REST interface to the available data.
 
 This deployment requires a local clone of the state repo, which is configured
 (by the same puppet manifest) to automatically pull down changes from its
