@@ -61,39 +61,52 @@ plan of matches, yet they must both agree on which teams were expected to be in
 the match in order for the state to be valid.
 
 Python clients can inspect a compstate using the [`sr.comp` package][srcomp-docs]
-which is provided by the main [`srcomp`](#srcomp-core) repository. This both
-ensures that the compstate is valid before yielding any information and presents
-the canonical view of the state of the competition. As well as being more
-convenient to work with, the presented view includes calculated data, such as
-the winners of matches and the resulting league points or knockout progression.
+which is provided by the main [`srcomp`][srcomp-core-overview] repository. This
+both ensures that the compstate is valid before yielding any information and
+presents the canonical view of the state of the competition. As well as being
+more convenient to work with, the presented view includes calculated data, such
+as the winners of matches and the resulting league points or knockout
+progression.
 
-Other clients are encouraged to use the [HTTP API](#srcomp-http) provided by the
-`srcomp-http` repository. In the expected deployment scenario a copy of the HTTP
-API will be hosted on a central machine (a "compbox") within the venue as well
-as on an external server. This ensures easy access to the HTTP API for both
-local and external clients without requiring a reliable internet connection to
-the venue.
+Other clients are encouraged to use the [HTTP API][srcomp-http-overview]
+provided by the `srcomp-http` repository. In the expected deployment scenario a
+copy of the HTTP API will be hosted on a central machine (a "compbox") within
+the venue as well as on an external server. This ensures easy access to the HTTP
+API for both local and external clients without requiring a reliable internet
+connection to the venue.
 
 The remainder of the SRComp suite builds on top of these two parts:
- * [SRComp scorer](#srcomp-scorer) provides a UI for score entry
- * [SRComp CLI](#srcomp-cli) provides command line tools for those handling
-   match operations
- * [SRComp puppet](#srcomp-puppet) provides deployment of a compbox, which includes:
-    * [SRComp HTTP](#srcomp-http) provides the HTTP API as discussed above
-    * [SRComp stream](#srcomp-stream) provides an event stream by wrapping the
-      HTTP API with polling
-    * [SRComp screens](#srcomp-screens) provides web pages suitable for as
-      in-venue full-screen information displays
- * [SRComp kiosk](#srcomp-kiosk) provides deployment of clients (typically
-   Raspberry Pis) pointed at SRComp screens
- * [Website pages](#website-pages) provides a mini-site of pages suitable for
-   integrating into an existing public website for the event
+ * [SRComp scorer][srcomp-scorer-overview] provides a UI for score entry
+ * [SRComp CLI][srcomp-cli-overview] provides command line tools for those
+   handling match operations
+ * [SRComp puppet][srcomp-puppet-overview] provides deployment of a compbox,
+   which includes:
+    * [SRComp HTTP][srcomp-http-overview] provides the HTTP API as discussed
+      above
+    * [SRComp stream][srcomp-stream-overview] provides an event stream by
+      wrapping the HTTP API with polling
+    * [SRComp screens][srcomp-screens-overview] provides web pages suitable for
+      as in-venue full-screen information displays
+ * [SRComp kiosk][srcomp-kiosk-overview] provides deployment of clients
+   (typically Raspberry Pis) pointed at SRComp screens
+ * [Website pages][website-pages-overview] provides a mini-site of pages
+   suitable for integrating into an existing public website for the event
 
 An overview of the individual components follow, though their READMEs contain
 more comprehensive summaries.
 
 
 [srcomp-docs]: http://srcomp.readthedocs.io/en/latest/
+
+[srcomp-cli-overview]: ./Component-Overview#srcomp-cli
+[srcomp-core-overview]: ./Component-Overview#srcomp-core
+[srcomp-http-overview]: ./Component-Overview#srcomp-http
+[srcomp-kiosk-overview]: ./Component-Overview#srcomp-kiosk
+[srcomp-puppet-overview]: ./Component-Overview#srcomp-puppet
+[srcomp-scorer-overview]: ./Component-Overview#srcomp-scorer
+[srcomp-screens-overview]: ./Component-Overview#srcomp-screens
+[srcomp-stream-overview]: ./Component-Overview#srcomp-stream
+[website-pages-overview]: ./Component-Overview#website-pages
 
 ## Deployment
 
@@ -109,103 +122,3 @@ Typically this is changed by manually `touch`ing the file.
 Details of previous deployments can be found at:
  * [[SR2016-Deployment]]
  * [[SR2017-Deployment]]
-
-### SRComp Puppet
-
-[srcomp-puppet.git](https://github.com/PeterJCLaw/srcomp-puppet) provides a
-puppet configuration suitable for creating the central "compbox" at the
-competition event. The "compbox" hosts all the SRComp related services needed to
-run the competition.
-
-A `Vagrantfile` is provided to simplify both development and deployment.
-
-### SRComp Kiosk
-
-[srcomp-kiosk.git](https://github.com/PeterJCLaw/srcomp-kiosk) provides a puppet configuration suitable for provisioning any of the Raspberry Pi based [screens](#srcomp-screens) at the competition.
-See the [INSTALL.md](https://github.com/PeterJCLaw/srcomp-kiosk/tree/master/INSTALL.md) file for setup instructions, including how to bootstrap the Pis.
-
-## Ranker
-
-[!["Build](https://travis-ci.org/PeterJCLaw/ranker.png?branch=master)](https://travis-ci.org/PeterJCLaw/ranker)
-[!["Docs](https://readthedocs.org/projects/ranker/badge/?version=latest)](https://ranker.readthedocs.io/)
-[ranker.git](https://github.com/PeterJCLaw/ranker)
-
-The ranker provides a generalised mechanism for ranking the participants results
-of an arbitrary game and awarding normalised points. It supports
-disqualifications and allows for ties and is used for calculating league points
-and in determining progression in knockouts.
-
-## SRComp (core)
-
-[!["Build](https://travis-ci.org/PeterJCLaw/srcomp.png?branch=master)](https://travis-ci.org/PeterJCLaw/srcomp)
-[!["Docs](https://readthedocs.org/projects/srcomp/badge/?version=latest)](https://srcomp.readthedocs.io/)
-[srcomp.git](https://github.com/PeterJCLaw/srcomp)
-
-This repository provides a Python API to accessing information about the state of the competition.
-It also includes some utilities for operating on compstate repos.
-
-Python clients should submodule this repo and then import it.
-```python
-from srcomp import SRComp
-comp = SRComp('/path/to/compstate')
-```
-
-## SRComp HTTP
-
-[!["Build](https://travis-ci.org/PeterJCLaw/srcomp-http.png?branch=master)](https://travis-ci.org/PeterJCLaw/srcomp-http)
-[!["Docs](https://readthedocs.org/projects/srcomp-http/badge/?version=latest)](https://srcomp-http.readthedocs.io/)
-[srcomp-http.git](https://github.com/PeterJCLaw/srcomp-http)
-
-This repository provides a JSON API to accessing information about the state of the competition.
-It is a lightweight [Flask][flask] application which wraps the SRComp core.
-
-Most clients are expected to use this to get their information about the competition.
-
-## SRComp Dev
-
-[srcomp-dev.git](https://github.com/PeterJCLaw/srcomp-dev) provides a development wrapper around the above HTTP application as well as including most of http clients via submodules.
-
-## SRComp CLI
-
-[srcomp-cli.git](https://github.com/PeterJCLaw/srcomp-cli) provides a collection of command-line tools for operating on or showing data from compstate repos.
-
-## Website pages
-
-[competition-website.git](https://github.org/PeterJCLaw/competition-website)
-
-To display information about the competition state to competitors and the general public over the competition weekend, there are a number of special web pages.
-
-There are two parts to these pages:
- 1. a collection of pages which assume that they sit in the `/comp/` url of the host website
- 2. a replacement for the site's homepage (`/`)
-
-Both of these are implemented as interactive [https://angularjs.org/ AngularJS] single-page applications on top of the HTTP API.
-
-## SRComp Stream
-
-[srcomp-stream.git](https://github.com/PeterJCLaw/srcomp-stream)
-
-A node.js service which polls the HTTP API for changes and issues events based on any detected.
-
-## SRComp Screens
-
-[srcomp-screens.git](https://github.com/PeterJCLaw/srcomp-screens)
-
-This repository contains the following screens:
-
- * The `arena.html` screens go in the four corners of the arena and display the current match information.
- * The `outside.html` screens go around the competition venue and display 4 rotating pieces of information: Knockout diagram, Leaderboard, Match Schedule and Scores.
- * The `shepherding.html` screen is used by the shepherds and contains information about the current and upcoming matches so the teams can be located in time. This replaced the previous [srcomp-shepherding.git](https://studentrobotics.org/cgit/srcomp-shepherding.git) in 2015.
- * The `staging.html` screen is used by the shepherds and contains information about the current and upcoming matches so the teams can be placed in the right arenas.
-
-These are implemented using a lightweight [SR JavaScript library](https://github.com/PeterJCLaw/srcomp-screens/tree/master/scripts/srobo.js) which interfaces with the HTTP API.
-
-## SRComp Scorer
-
-[srcomp-scorer.git](https://github.com/PeterJCLaw/srcomp-scorer)
-
-A [Flask][flask] application which manages score entry into the compstate. It
-ensures that scores are entered into the proper format as well as validating
-that the submitted scores pass validation by the compstate's scorer.
-
-[flask]: http://flask.pocoo.org/
