@@ -47,8 +47,34 @@ Information about the competition is stored in a _compstate_ repo.
 This includes all the core data about the competition, from when the matches are to what the scores of a given match were.
 See the [dummy-comp](https://github.com/PeterJCLaw/dummy-comp) repo for an example.
 
-The following the main components of the system.
-For further details on each of them, see their respective READMEs.
+While the _compstate_ repo for any given event is the ultimate source of truth
+and (being YAML) is largely human-readable, all interaction with the contained
+data is expected to be done using the tooling and APIs provided by SRComp,
+rather than by direct inspection of the files.
+
+This is largely as the data in the compstate is in a fairly raw form, though it
+also contains a substantial amount of coupling between files. As a couple of
+examples: the compstate store the game points scored for each match, but doesn't
+include the normalisation of those scores nor an explicit record of who won the
+match. Relatedly, the scores for a given match are stored separately from the
+plan of matches, yet they must both agree on which teams were expected to be in
+the match in order for the state to be valid.
+
+Python clients can inspect a compstate using the `sr.comp` package which is
+provided by the main `srcomp` repository. This both ensures that the compstate
+is valid before yielding any information and presents the canonical view of the
+state of the competition. As well as being more convenient to work with, the
+presented view includes calculated data, such as the winners of matches and the
+resulting league points or knockout progression.
+
+Other clients are encouraged to use the HTTP API provided by the `srcomp-http`
+repository. In the expected deployment scenario a copy of the HTTP API will be
+hosted on a central machine (a "compbox") within the venue as well as on an
+external server. This ensures easy access to the HTTP API for both local and
+external clients without requiring a reliable internet connection to the venue.
+
+An overview of the individual components follow, though their READMEs contain
+more comprehensive summaries.
 
 
 ## Deployment
