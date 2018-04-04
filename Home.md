@@ -26,6 +26,8 @@ SRComp includes support for:
  * large-screen displays of information for the audience
  * web pages with information for an external audience
  * web pages with information for competitors
+ * real-time updates of the state of the competition, including consistent
+   distributed hosting of the displays and HTTP API
 
 A more complete overview of the project's original requirements is available at
 [competition software](./Competition-Software).
