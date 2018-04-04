@@ -41,11 +41,13 @@ smaller, events.
 
 ## Structure
 
-SRComp is highly modular, with each of its components addressing a specific need and occupying its own git repository.
+SRComp is highly modular, with each of its components addressing a specific need
+and occupying its own git repository.
 
-Information about the competition is stored in a _compstate_ repo.
-This includes all the core data about the competition, from when the matches are to what the scores of a given match were.
-See the [dummy-comp](https://github.com/PeterJCLaw/dummy-comp) repo for an example.
+Information about the competition is stored in a _compstate_ repo. This includes
+all the core data about the competition, from when the matches are to what the
+scores of a given match were. See the
+[dummy-comp](https://github.com/PeterJCLaw/dummy-comp) repo for an example.
 
 While the _compstate_ repo for any given event is the ultimate source of truth
 and (being YAML) is largely human-readable, all interaction with the contained
@@ -110,15 +112,20 @@ more comprehensive summaries.
 
 ## Deployment
 
-When deployed (via the [comp-api](https://studentrobotics.org/cgit/server/puppet.git/tree/modules/www/manifests/comp-api.pp) puppet manifest), SRComp HTTP is run as a WSGI module within apache.
+When deployed (via the [comp-api][comp-api-puppet] puppet manifest), SRComp HTTP is run as a WSGI module within apache.
 This presents the world with a consistent REST interface to the available data.
 
-This deployment requires a local clone of the state repo, which is configured (by the same puppet manifest) to automatically pull down changes from its canonical remote.
-While this updates the content of the state repo, it does not cause SRComp HTTP to actually reload the data (which is cached for sanity).
+This deployment requires a local clone of the state repo, which is configured
+(by the same puppet manifest) to automatically pull down changes from its
+canonical remote. While this updates the content of the state repo, it does not
+cause SRComp HTTP to actually reload the data (which is cached for sanity).
 
-The HTTP layer will instead only reload its data when the modification time of the `.update-pls` file within root of the state repo.
-Typically this is changed by manually `touch`ing the file.
+The HTTP layer will instead only reload its data when the modification time of
+the `.update-pls` file within root of the state repo. Typically this is changed
+by manually `touch`ing the file.
 
 Details of previous deployments can be found at:
  * [[SR2016-Deployment]]
  * [[SR2017-Deployment]]
+
+[comp-api-puppet]: https://studentrobotics.org/cgit/server/puppet.git/tree/modules/www/manifests/comp-api.pp
