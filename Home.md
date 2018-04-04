@@ -60,12 +60,13 @@ match. Similarly, the scores for a given match are stored separately from the
 plan of matches, yet they must both agree on which teams were expected to be in
 the match in order for the state to be valid.
 
-Python clients can inspect a compstate using the `sr.comp` package which is
-provided by the main `srcomp` repository. This both ensures that the compstate
-is valid before yielding any information and presents the canonical view of the
-state of the competition. As well as being more convenient to work with, the
-presented view includes calculated data, such as the winners of matches and the
-resulting league points or knockout progression.
+Python clients can inspect a compstate using the [`sr.comp`
+package](http://srcomp.readthedocs.io/en/latest/) which is provided by the main
+`srcomp` repository. This both ensures that the compstate is valid before
+yielding any information and presents the canonical view of the state of the
+competition. As well as being more convenient to work with, the presented view
+includes calculated data, such as the winners of matches and the resulting
+league points or knockout progression.
 
 Other clients are encouraged to use the HTTP API provided by the `srcomp-http`
 repository. In the expected deployment scenario a copy of the HTTP API will be
