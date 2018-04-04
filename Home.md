@@ -79,7 +79,7 @@ The remainder of the SRComp suite builds on top of these two parts:
  * [SRComp CLI](#srcomp-cli) provides command line tools for those handling
    match operations
  * [SRComp puppet](#srcomp-puppet) provides deployment of a compbox, which includes:
-    * [HTTP API](#srcomp-http)
+    * [SRComp HTTP](#srcomp-http) provides the HTTP API as discussed above
     * [SRComp stream](#srcomp-stream) provides an event stream by wrapping the
       HTTP API with polling
     * [SRComp screens](#srcomp-screens) provides web pages suitable for as
