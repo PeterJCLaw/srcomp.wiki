@@ -157,7 +157,7 @@ comp = SRComp('/path/to/compstate')
 [srcomp-http.git](https://github.com/PeterJCLaw/srcomp-http)
 
 This repository provides a JSON API to accessing information about the state of the competition.
-It is a lightweight [http://flask.pocoo.org/ Flask] application which wraps the SRComp core.
+It is a lightweight [Flask][flask] application which wraps the SRComp core.
 
 Most clients are expected to use this to get their information about the competition.
 
@@ -204,7 +204,8 @@ These are implemented using a lightweight [SR JavaScript library](https://github
 
 [srcomp-scorer.git](https://github.com/PeterJCLaw/srcomp-scorer)
 
-A [flask](http://flask.pocoo.org/) application which manages score entry into
-the compstate. It ensures that scores are entered into the proper format as well
-as validating that the submitted scores pass validation by the compstate's
-scorer.
+A [Flask][flask] application which manages score entry into the compstate. It
+ensures that scores are entered into the proper format as well as validating
+that the submitted scores pass validation by the compstate's scorer.
+
+[flask]: http://flask.pocoo.org/
