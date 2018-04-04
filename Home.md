@@ -48,7 +48,6 @@ See the [dummy-comp](https://github.com/PeterJCLaw/dummy-comp) repo for an examp
 The following the main components of the system.
 For further details on each of them, see their respective READMEs.
 
-Issues with any part of the system are reported on Student Robotics' trac instance, using the [SRComp suite](https://www.studentrobotics.org/trac/query?status=!closed&component=SRComp%20suite) component.
 
 ## Deployment
 
