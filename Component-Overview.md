@@ -98,7 +98,7 @@ that the submitted scores pass validation by the compstate's scorer.
 
 ## Website pages
 
-[competition-website.git](https://github.org/PeterJCLaw/competition-website)
+[competition-website.git](https://github.com/PeterJCLaw/competition-website)
 
 To display information about the competition state to competitors and the
 general public over the competition weekend, there are a number of special web
