@@ -1,0 +1,146 @@
+# Competition Preparation
+
+The preparation work needed to use SRComp for a competition is fairly common
+between competitions, so is detailed here as a guide. Eventually some of this
+may be automated, though it has not yet proved to be worth it.
+
+## Create a compstate
+
+By far the easiest way to create a compstate is to find a recently used one and
+modify it as needed. While this isn't particularly elegant, it generally works
+well.
+
+The steps frequently taken are:
+1. Find a "good" previous compstate
+1. `git checkout` the earliest commit in that repo which looks fairly complete
+   but doesn't have too much competition specific information added. While it is
+   possible to start with a more complete compstate and strip it back, the
+   author prefers to keep the first commit of a new compstate as a generic
+   starting point, meaning that copying one of those is likely much easier.
+1. Copy the files (but not the `.git` repo directory) from that compstate into a
+   freshly created repo
+1. Update the dates (`schedule.yaml`), arena info (`arena.yaml`), venue layout
+   (`layout.yaml`) & shepherding details (`shepherding.yaml`) and list of teams
+   (`teams.yaml`)
+1. Commit the result
+
+At this point you'll likely have a compstate which can't be loaded. This is
+expected -- the state as it stands isn't useful to run a competition!
+
+*Note*: Running the validator (`srcomp validate path/to/compstate`) can help you
+identify what is needed to prepare the compstate for use, however it is
+primarily intended to validate a complete compstate during a competition so may
+both emit warnings which can be ignored at this stage and also miss other
+things. (For example it doesn't care about the presence of a `deployments.yaml`,
+but you probably do!)
+
+## Configure game scoring
+
+Since SRComp is designed to be used at a variety of competitions with minimal
+changes, it is (mostly) agnostic to the rules of the game being played and to
+the scoring logic needed.
+
+There are three things which need to be done to provide this:
+
+- design the score input and recording formats
+- [update the SRComp Scorer](#update-srcomp-scorer)
+- [implement `scoring/score.py`](#implement-score-py) in the compstate repo;
+  this is used to interpret the recorded game scores
+
+Typically an outline of the score input design is the starting point as that
+defines the data which will be captured and roughly what shape that data will
+be, though it is recommended that the processing of that data be considered at
+the same time.
+
+The [score sheet design](#create-a-score-sheet) itself is then used both:
+- in the arena by the match officials to record the game state (as printed sheets)
+- as the UI design for the scorer
+
+Game designers may also wish to consider the design of the score sheets when
+designing the rules for a game.
+
+### Implement `score.py`
+
+SRComp expects that each compstate will contain a Python module at
+`scoring/score.py` which contains a `Scorer` class that is compatible with
+[`libproton`](https://github.com/PeterJCLaw/libproton).
+
+**Note**: SRComp does not actually use `libproton` and `scoring/score.py`
+_should not_ assume that `libproton` will be available at import-time.
+
+That limitation being noted, you may find it useful to have `scoring/score.py`
+be executable and import `libproton` when it is run directly:
+
+``` python
+#!/usr/bin/env python
+
+class Scorer:
+    ...
+
+if __name__ == '__main__':
+    import libproton
+    libproton.main(Scorer)
+```
+
+This allows running the score script directly to develop it or to check
+individual results.
+
+### Create a score sheet
+
+The match officials in the arena will need a way to record the result of each
+game. Whether done directly or via paper score sheets, the following guidance
+ensures that the right data is easily captured.
+
+*Note*: it is highly recommended (and here assumed) that each game have two or
+more match officials who each independently record the whole of the result of
+each game. This helps catch errors early and reduces disputes from competitors.
+
+The score sheet should:
+- capture the match id (number and arena)
+- capture the name of the official; this simplifies the resolution of
+  discrepancies as you can easily ask the relevant people
+- capture the identities of the teams which are _actually_ present in each
+  starting zone of the arena (rather than merely those which were _expected_ to
+  be present)
+- capture whether a team was present in each starting zone
+- capture the _whole_ of the game result; i.e: in a game where tokens are moved
+  around, always record the position of _all_ of the tokens, rather than just
+  those in scoring zones. This makes it easy to do consistency checking on the
+  result -- if there are too many tokens recorded, then you know something is
+  amiss!
+- visually resemble the arena, including obstacles and other markings. A diagram
+  of the arena from the rulebook for the game is usually a good starting point
+  for this aspect. It may be useful to include external reference points too,
+  however care should be taken that these will _always_ be correct (particularly
+  if an event has multiple arenas).
+- contain instructions on its use, however if these require more than about 15
+  seconds to read they are either too detailed or the score sheet is too
+  complicated
+
+It should be assumed that the score sheets will be used by match officials who:
+- aren't familiar with the rules of the game being played
+- are in a rush
+- haven't seen one before
+- are in an environment with poor lighting
+
+Care must therefore be taken to ensure that the score sheets are both simple to
+understand and easy to use.
+
+
+### Update SRComp Scorer
+
+While the core SRComp library is agnostic with regards to the scoring details,
+the SRComp Scorer currently requires manually updating for each competition.
+This may be resolved at some point, though it has not yet proved worth the
+effort to produce a fully generic UI expression mechanism.
+
+The SRComp Scorer should be branched and modified such that:
+- its score editing view resembles the score sheet
+- its backend can store data from the score sheets in a format the `score.py` expects
+- its backend can load data from that format for display in its editing view
+
+In general the Scorer will not need modification for the purposes of _verifying_
+that data as that is the role of the `score.py` script. Internally the Scorer
+uses the SRComp library and its validation mechanisms, so any errors from the
+compstate's `score.py` (or from SRComp's validation checks) will be propagated
+to the user anyway.
