@@ -50,6 +50,8 @@ Information about the competition is stored in a _compstate_ repo. This includes
 all the core data about the competition, from when the matches are to what the
 scores of a given match were. See the
 [dummy-comp](https://github.com/PeterJCLaw/dummy-comp) repo for an example.
+This wiki also contains notes on [preparing a compstate for a
+competition](./Competition-Preparation).
 
 While the _compstate_ repo for any given event is the ultimate source of truth
 and (being YAML) is largely human-readable, all interaction with the contained
