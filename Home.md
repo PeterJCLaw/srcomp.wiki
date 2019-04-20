@@ -143,6 +143,7 @@ by manually `touch`ing the file.
 Details of previous deployments can be found at:
  * [[SR2016-Deployment]]
  * [[SR2017-Deployment]]
+ * [[SR2019-Deployment]]
 
 [legacy-puppet-srcomp]: https://studentrobotics.org/cgit/server/puppet.git/tree/modules/sr_site/manifests/srcomp.pp
 [legacy-puppet-comp-api]: https://studentrobotics.org/cgit/server/puppet.git/tree/modules/www/manifests/comp_api.pp
