@@ -120,9 +120,16 @@ more comprehensive summaries.
 
 ## Deployment
 
-When deployed (via the [comp-api][comp-api-puppet] puppet manifest), SRComp HTTP
-is run as a WSGI module within apache. This presents the world with a consistent
-REST interface to the available data.
+If you are deploying to a "compbox" (a standalone machine intended to host
+SRComp services), deployment should be achieved using [SRComp puppet]. This is
+the recommended route for most deployments as it is the most complete.
+
+Alternatively, if you wish to deploy SRComp services within an existing puppet
+configuration, there is an example of doing that via the
+[`srcomp.pp`][legacy-puppet-srcomp] and [`comp_api.pp`][legacy-puppet-comp-api]
+puppet manifests which are part of the configuration for Student Robotics'
+legacy server. Note that this only includes configuration for the HTTP API and
+accepting deployments, but none of the other services.
 
 This deployment requires a local clone of the state repo, which is configured
 (by the same puppet manifest) to automatically pull down changes from its
@@ -137,7 +144,8 @@ Details of previous deployments can be found at:
  * [[SR2016-Deployment]]
  * [[SR2017-Deployment]]
 
-[comp-api-puppet]: https://studentrobotics.org/cgit/server/puppet.git/tree/modules/www/manifests/comp_api.pp
+[legacy-puppet-srcomp]: https://studentrobotics.org/cgit/server/puppet.git/tree/modules/sr_site/manifests/srcomp.pp
+[legacy-puppet-comp-api]: https://studentrobotics.org/cgit/server/puppet.git/tree/modules/www/manifests/comp_api.pp
 
 ## Usage
 
