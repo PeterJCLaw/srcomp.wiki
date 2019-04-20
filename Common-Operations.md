@@ -88,6 +88,10 @@ For example, the following adds a 90 second delay starting from the current time
 ```
 $ srcomp add-delay ./compstate 1m30s
 ```
+You can also add a delay to the current (in-progress) match slot using:
+```
+$ srcomp add-delay ./compstate 1m30s "current match"
+```
 The result is a modified compstate ready for the delay to be inspected and
 committed.
 
