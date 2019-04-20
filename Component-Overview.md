@@ -44,11 +44,13 @@ Most clients are expected to use this to get their information about the competi
 ## SRComp Puppet
 
 [srcomp-puppet.git](https://github.com/PeterJCLaw/srcomp-puppet) provides a
-puppet configuration suitable for creating the central "compbox" at the
-competition event. The "compbox" hosts all the SRComp related services needed to
-run the competition.
+puppet configuration suitable for creating a "compbox" at the competition venue
+or as publicly hosted copy of the relevant services. The "compbox" hosts all the
+SRComp related services needed to run the competition.
 
-A `Vagrantfile` is provided to simplify both development and deployment.
+A `Vagrantfile` is provided to simplify development.
+
+Ubuntu and Raspbian are supported for deployment.
 
 ## SRComp Stream
 
