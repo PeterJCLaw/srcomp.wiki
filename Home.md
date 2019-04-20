@@ -137,7 +137,7 @@ Details of previous deployments can be found at:
  * [[SR2016-Deployment]]
  * [[SR2017-Deployment]]
 
-[comp-api-puppet]: https://studentrobotics.org/cgit/server/puppet.git/tree/modules/www/manifests/comp-api.pp
+[comp-api-puppet]: https://studentrobotics.org/cgit/server/puppet.git/tree/modules/www/manifests/comp_api.pp
 
 ## Usage
 
