@@ -6,7 +6,7 @@ and occupying its own git repository.
 
 ## Ranker
 
-[!["Build](https://travis-ci.org/PeterJCLaw/ranker.png?branch=master)](https://travis-ci.org/PeterJCLaw/ranker)
+[!["Build](https://circleci.com/gh/PeterJCLaw/ranker.svg?style=svg)](https://circleci.com/gh/PeterJCLaw/ranker)
 [!["Docs](https://readthedocs.org/projects/ranker/badge/?version=latest)](https://ranker.readthedocs.io/)
 [ranker.git](https://github.com/PeterJCLaw/ranker)
 
