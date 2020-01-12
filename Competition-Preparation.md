@@ -44,7 +44,7 @@ There are three things which need to be done to provide this:
 
 - design the score input and recording formats
 - [update the SRComp Scorer](#update-srcomp-scorer)
-- [implement `scoring/score.py`](#implement-score-py) in the compstate repo;
+- [implement `scoring/score.py`](#implement-scorepy) in the compstate repo;
   this is used to interpret the recorded game scores
 
 Typically an outline of the score input design is the starting point as that
