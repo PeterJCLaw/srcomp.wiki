@@ -90,6 +90,7 @@ file for setup instructions, including how to bootstrap the Pis.
 
 ## SRComp Scorer
 
+[!["Build](https://travis-ci.org/PeterJCLaw/srcomp-scorer.png?branch=master)](https://travis-ci.org/PeterJCLaw/srcomp-scorer)
 [srcomp-scorer.git](https://github.com/PeterJCLaw/srcomp-scorer)
 
 A [Flask][flask] application which manages score entry into the compstate. It
@@ -120,6 +121,9 @@ development wrapper around the above HTTP application as well as including most
 of http clients via submodules.
 
 ## SRComp CLI
+
+[!["Build](https://travis-ci.org/PeterJCLaw/srcomp-cli.png?branch=master)](https://travis-ci.org/PeterJCLaw/srcomp-cli)
+[!["Docs](https://readthedocs.org/projects/srcomp-cli/badge/?version=latest)](https://srcomp-cli.readthedocs.io/)
 
 [srcomp-cli.git](https://github.com/PeterJCLaw/srcomp-cli) provides a collection
 of command-line tools for operating on or showing data from compstate repos.
