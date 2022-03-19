@@ -137,10 +137,26 @@ understand and easy to use.
 ### Implement `update.html`
 
 SRComp Scorer expects that each compstate will contain an HTML Jinja 2 template
-file at `scoring/update.html` which extends [`_update.html`][update-base]. See
-the base template for details of what can be overridden.
+file at `scoring/update.html` which extends [`_update.html`][update-base]. This
+makes use of Jinja's support for [Template Inheritance][jinja-inheritance], such
+that parts of the template expressed as `blocks` can easily be overridden.
+
+For example you may wish to override the inputs for the scoring zones:
+
+``` jinja
+{% block zone_0 %}
+    {{ input_tla(110, 70, 0) }}
+    {{ input_tokens(60, 120, 0) }}
+    {{ input_present(80, 170, 0) }}
+    {{ input_disqualified(35, 220, 0) }}
+{% endblock %}
+```
+
+See the base template for details of the blocks which can be tuned by the
+compstate.
 
 [update-base]: https://github.com/PeterJCLaw/srcomp-scorer/blob/master/sr/comp/scorer/templates/_update.html
+[jinja-inheritance]: https://jinja.palletsprojects.com/en/3.0.x/templates/#template-inheritance
 
 ### Implement `converter.py`
 
