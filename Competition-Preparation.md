@@ -44,9 +44,13 @@ the scoring logic needed.
 There are three things which need to be done to provide this:
 
 - design the score input and recording formats
-- [update the SRComp Scorer](#update-srcomp-scorer)
 - [implement `scoring/score.py`](#implement-scorepy) in the compstate repo;
   this is used to interpret the recorded game scores
+- [implement `scoring/update.html`](#implement-updatehtml) in the compstate
+  repo; this provides the UI for SRComp Scorer
+- [implement `scoring/converter.py`](#implement-converterpy) in the compstate
+  repo; this is used by SRComp Scorer to transform the score data between the
+  formats it needs
 
 Typically an outline of the score input design is the starting point as that
 defines the data which will be captured and roughly what shape that data will
@@ -130,22 +134,36 @@ It should be assumed that the score sheets will be used by match officials who:
 Care must therefore be taken to ensure that the score sheets are both simple to
 understand and easy to use.
 
+### Implement `update.html`
 
-### Update SRComp Scorer
+SRComp Scorer expects that each compstate will contain an HTML Jinja 2 template
+file at `scoring/update.html` which extends [`_update.html`][update-base]. See
+the base template for details of what can be overridden.
 
-While the core SRComp library is agnostic with regards to the scoring details,
-the SRComp Scorer currently requires manually updating for each competition.
-This may be resolved at some point, though it has not yet proved worth the
-effort to produce a fully generic UI expression mechanism.
+[update-base]: https://github.com/PeterJCLaw/srcomp-scorer/blob/master/sr/comp/scorer/templates/_update.html
 
-The SRComp Scorer should be branched and modified such that:
+### Implement `converter.py`
 
-- its score editing view resembles the score sheet
-- its backend can store data from the score sheets in a format the `score.py` expects
-- its backend can load data from that format for display in its editing view
+SRComp Scorer expects that each compstate will contain a Python module at
+`scoring/converter.py` which contains a `Converter` class that will be used to
+transform the score data between the various internal formats needed. See
+[`sr.comp.scorer.Converter`][converter-class] for details of the API and formats
+needed.
 
-In general the Scorer will not need modification for the purposes of _verifying_
-that data as that is the role of the `score.py` script. Internally the Scorer
+Implementations may assume that `sr.comp.scorer` is available at runtime and
+therefore a common pattern is to extend the base `Converter` class:
+
+``` python
+from sr.comp.scorer import Converter as BaseConverter
+
+class Converter(BaseConverter):
+    ...
+```
+
+Note: the converter script should not attempt to verify the content of the
+scoring data as that is the role of the `score.py` script. Internally the Scorer
 uses the SRComp library and its validation mechanisms, so any errors from the
 compstate's `score.py` (or from SRComp's validation checks) will be propagated
 to the user anyway.
+
+[converter-class]: https://github.com/PeterJCLaw/srcomp-scorer/blob/master/sr/comp/scorer/converter.py
