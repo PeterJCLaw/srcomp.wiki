@@ -11,6 +11,7 @@ modify it as needed. While this isn't particularly elegant, it generally works
 well.
 
 The steps frequently taken are:
+
 1. Find a "good" previous compstate
 1. `git checkout` the earliest commit in that repo which looks fairly complete
    but doesn't have too much competition specific information added. While it is
@@ -53,6 +54,7 @@ be, though it is recommended that the processing of that data be considered at
 the same time.
 
 The [score sheet design](#create-a-score-sheet) itself is then used both:
+
 - in the arena by the match officials to record the game state (as printed sheets)
 - as the UI design for the scorer
 
@@ -96,6 +98,7 @@ more match officials who each independently record the whole of the result of
 each game. This helps catch errors early and reduces disputes from competitors.
 
 The score sheet should:
+
 - capture the match id (number and arena)
 - capture the name of the official; this simplifies the resolution of
   discrepancies as you can easily ask the relevant people
@@ -118,6 +121,7 @@ The score sheet should:
   complicated
 
 It should be assumed that the score sheets will be used by match officials who:
+
 - aren't familiar with the rules of the game being played
 - are in a rush
 - haven't seen one before
@@ -135,6 +139,7 @@ This may be resolved at some point, though it has not yet proved worth the
 effort to produce a fully generic UI expression mechanism.
 
 The SRComp Scorer should be branched and modified such that:
+
 - its score editing view resembles the score sheet
 - its backend can store data from the score sheets in a format the `score.py` expects
 - its backend can load data from that format for display in its editing view
