@@ -17,7 +17,7 @@ and in determining progression in knockouts.
 
 ## SRComp (core)
 
-[!["Build](https://travis-ci.org/PeterJCLaw/srcomp.png?branch=master)](https://travis-ci.org/PeterJCLaw/srcomp)
+[!["Build](https://circleci.com/gh/PeterJCLaw/srcomp.png?branch=main)](https://circleci.com/gh/PeterJCLaw/srcomp)
 [!["Docs](https://readthedocs.org/projects/srcomp/badge/?version=latest)](https://srcomp.readthedocs.io/)
 [srcomp.git](https://github.com/PeterJCLaw/srcomp)
 
@@ -32,7 +32,7 @@ comp = SRComp('/path/to/compstate')
 
 ## SRComp HTTP
 
-[!["Build](https://travis-ci.org/PeterJCLaw/srcomp-http.png?branch=master)](https://travis-ci.org/PeterJCLaw/srcomp-http)
+[!["Build](https://circleci.com/gh/PeterJCLaw/srcomp-http.png?branch=main)](https://circleci.com/gh/PeterJCLaw/srcomp-http)
 [!["Docs](https://readthedocs.org/projects/srcomp-http/badge/?version=latest)](https://srcomp-http.readthedocs.io/)
 [srcomp-http.git](https://github.com/PeterJCLaw/srcomp-http)
 
@@ -78,19 +78,19 @@ This repository contains the following screens:
    about the current and upcoming matches so the teams can be placed in the
    right arenas.
 
-These are implemented using a lightweight [SR JavaScript library](https://github.com/PeterJCLaw/srcomp-screens/tree/master/scripts/srobo.js) which interfaces with the HTTP API.
+These are implemented using a lightweight [SR JavaScript library](https://github.com/PeterJCLaw/srcomp-screens/tree/main/scripts/srobo.js) which interfaces with the HTTP API.
 
 ## SRComp Kiosk
 
 [srcomp-kiosk.git](https://github.com/PeterJCLaw/srcomp-kiosk) provides a puppet
 configuration suitable for provisioning any of the Raspberry Pi based
 [screens](#srcomp-screens) at the competition. See the
-[INSTALL.md](https://github.com/PeterJCLaw/srcomp-kiosk/tree/master/INSTALL.md)
+[INSTALL.md](https://github.com/PeterJCLaw/srcomp-kiosk/tree/main/INSTALL.md)
 file for setup instructions, including how to bootstrap the Pis.
 
 ## SRComp Scorer
 
-[!["Build](https://travis-ci.org/PeterJCLaw/srcomp-scorer.png?branch=master)](https://travis-ci.org/PeterJCLaw/srcomp-scorer)
+[!["Build](https://circleci.com/gh/PeterJCLaw/srcomp-scorer.png?branch=main)](https://circleci.com/gh/PeterJCLaw/srcomp-scorer)
 [srcomp-scorer.git](https://github.com/PeterJCLaw/srcomp-scorer)
 
 A [Flask][flask] application which manages score entry into the compstate. It
@@ -122,7 +122,7 @@ of http clients via submodules.
 
 ## SRComp CLI
 
-[!["Build](https://travis-ci.org/PeterJCLaw/srcomp-cli.png?branch=master)](https://travis-ci.org/PeterJCLaw/srcomp-cli)
+[!["Build](https://circleci.com/gh/PeterJCLaw/srcomp-cli.png?branch=main)](https://circleci.com/gh/PeterJCLaw/srcomp-cli)
 [!["Docs](https://readthedocs.org/projects/srcomp-cli/badge/?version=latest)](https://srcomp-cli.readthedocs.io/)
 
 [srcomp-cli.git](https://github.com/PeterJCLaw/srcomp-cli) provides a collection

@@ -155,7 +155,7 @@ For example you may wish to override the inputs for the scoring zones:
 See the base template for details of the blocks which can be tuned by the
 compstate.
 
-[update-base]: https://github.com/PeterJCLaw/srcomp-scorer/blob/master/sr/comp/scorer/templates/_update.html
+[update-base]: https://github.com/PeterJCLaw/srcomp-scorer/blob/main/sr/comp/scorer/templates/_update.html
 [jinja-inheritance]: https://jinja.palletsprojects.com/en/3.0.x/templates/#template-inheritance
 
 ### Implement `converter.py`
@@ -182,4 +182,4 @@ uses the SRComp library and its validation mechanisms, so any errors from the
 compstate's `score.py` (or from SRComp's validation checks) will be propagated
 to the user anyway.
 
-[converter-class]: https://github.com/PeterJCLaw/srcomp-scorer/blob/master/sr/comp/scorer/converter.py
+[converter-class]: https://github.com/PeterJCLaw/srcomp-scorer/blob/main/sr/comp/scorer/converter.py
