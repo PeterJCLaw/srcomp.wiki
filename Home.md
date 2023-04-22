@@ -130,7 +130,7 @@ configuration, there is an example of doing that via the
 [`srcomp.pp`][legacy-puppet-srcomp] and [`comp_api.pp`][legacy-puppet-comp-api]
 puppet manifests which are part of the configuration for Student Robotics'
 legacy server. Note that this only includes configuration for the HTTP API and
-accepting deployments, but none of the other services.
+accepting state deployments, but none of the other services.
 
 Details of previous deployments can be found at:
  * [[SR2016-Deployment]]
