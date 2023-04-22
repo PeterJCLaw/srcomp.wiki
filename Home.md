@@ -132,15 +132,6 @@ puppet manifests which are part of the configuration for Student Robotics'
 legacy server. Note that this only includes configuration for the HTTP API and
 accepting deployments, but none of the other services.
 
-This deployment requires a local clone of the state repo, which is configured
-(by the same puppet manifest) to automatically pull down changes from its
-canonical remote. While this updates the content of the state repo, it does not
-cause SRComp HTTP to actually reload the data (which is cached for sanity).
-
-The HTTP layer will instead only reload its data when the modification time of
-the `.update-pls` file within root of the state repo. Typically this is changed
-by manually `touch`ing the file.
-
 Details of previous deployments can be found at:
  * [[SR2016-Deployment]]
  * [[SR2017-Deployment]]
