@@ -122,8 +122,8 @@ more comprehensive summaries.
 ## Deployment
 
 If you are deploying to a "compbox" (a standalone machine intended to host
-SRComp services), deployment should be achieved using [SRComp puppet]. This is
-the recommended route for most deployments as it is the most complete.
+SRComp services), deployment should be achieved using [SRComp puppet][srcomp-puppet-overview].
+This is the recommended route for most deployments as it is the most complete.
 
 Alternatively, if you wish to deploy SRComp services within an existing puppet
 configuration, there is an example of doing that via the
@@ -146,8 +146,8 @@ Details of previous deployments can be found at:
  * [[SR2017-Deployment]]
  * [[SR2019-Deployment]]
 
-[legacy-puppet-srcomp]: https://studentrobotics.org/cgit/server/puppet.git/tree/modules/sr_site/manifests/srcomp.pp
-[legacy-puppet-comp-api]: https://studentrobotics.org/cgit/server/puppet.git/tree/modules/www/manifests/comp_api.pp
+[legacy-puppet-srcomp]: https://github.com/srobo/server-puppet/blob/094cd8f1694a54647efbb9840bc0675798b925b5^/modules/sr_site/manifests/srcomp.pp
+[legacy-puppet-comp-api]: https://github.com/srobo/server-puppet/blob/094cd8f1694a54647efbb9840bc0675798b925b5^/modules/www/manifests/comp_api.pp
 
 ## Usage
 
