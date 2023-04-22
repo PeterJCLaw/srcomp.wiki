@@ -35,9 +35,10 @@ A more complete overview of the project's original requirements is available at
 ## History
 
 SRComp was created for [Student Robotics](https://studentrobotics.org)' 2014
-competition, and was subsequently improved upon and used in the following three
-years. It has also been used for a number of other similar, though usually
-smaller, events.
+competition, and has been used for all subsequent competitions. It has also been
+used for a number of other similar, though usually smaller, events.
+
+SRComp remains under active development.
 
 ## Structure
 
