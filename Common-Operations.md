@@ -57,13 +57,17 @@ API][srcomp-http-overview]) of a compstate are stored within the compstate as a
 list of hostnames. The person performing the deploy must be able to SSH into
 each host as the user `srcomp` using key based authentication.
 
-Changes are deployed by running the `srcomp deploy` command with the path to the
-compstate repo to deploy. The compstate must be checked out at the version to
-deploy and must not have any local changes.
+Changes are deployed by running the [`srcomp deploy` command][srcomp-deploy]
+with the path to the compstate repo to deploy. The compstate must be checked out
+at the version to deploy and must not have any local changes.
 
 As part of the process, the compstate is validated and the deployed versions are
 checked. Deployments which are already running the expected version are skipped
 and others are updated.
+
+For events with more than one person deploying changes, the [`srcomp fetch`
+command][srcomp-fetch] provides a way to fetch the latest changes from both a
+shared upstream and from all deployments.
 
 
 ## Delaying matches
@@ -119,6 +123,8 @@ $ (cd ./compstate \
 
 
 [srcomp-cli-overview]: ./Component-Overview#srcomp-cli
+[srcomp-deploy]: https://srcomp-cli.readthedocs.io/en/latest/commands/deploy.html
+[srcomp-fetch]: https://srcomp-cli.readthedocs.io/en/latest/commands/fetch.html
 [srcomp-http-overview]: ./Component-Overview#srcomp-http
 [srcomp-scorer-overview]: ./Component-Overview#srcomp-scorer
 [srcomp-screens-overview]: ./Component-Overview#srcomp-screens
