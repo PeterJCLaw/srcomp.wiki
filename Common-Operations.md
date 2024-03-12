@@ -55,7 +55,7 @@ The following steps are needed:
   managing your own virtualenvs.
 
   [Shell completions][srcomp-cli-completions] are available for `bash`, however
-  setup of these is currently manual.
+  setup of these is [currently manual][srcomp-cli-install-completions-issue].
 
 * Configure read/write access to the upstream compstate hosting.
 
@@ -155,6 +155,7 @@ $ (cd ./compstate \
 [pipx]: https://pipx.pypa.io/
 [srcomp-authorized_keys]: https://github.com/PeterJCLaw/srcomp-puppet/blob/main/modules/compbox/files/srcomp-authorized_keys
 [srcomp-cli-completions]: https://github.com/PeterJCLaw/srcomp-cli?tab=readme-ov-file#usage
+[srcomp-cli-install-completions-issue]: https://github.com/PeterJCLaw/srcomp-cli/issues/25
 [srcomp-cli-overview]: ./Component-Overview#srcomp-cli
 [srcomp-deploy]: https://srcomp-cli.readthedocs.io/en/latest/commands/deploy.html
 [srcomp-fetch]: https://srcomp-cli.readthedocs.io/en/latest/commands/fetch.html
