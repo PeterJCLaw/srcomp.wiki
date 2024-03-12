@@ -39,6 +39,36 @@ Once the scores are committed, they can be deployed using [`srcomp
 deploy`](#deploying-changes).
 
 
+## Client preparation
+
+Various personnel may need to interact with a raw compstate during the course of
+a competition event. They will need to set up their local environment ahead of
+time to ensure that any actions they take can be performed efficiently in the
+moment.
+
+The following steps are needed:
+
+* Set up [SRComp CLI][srcomp-cli-overview] locally.
+
+  This can be installed with `pipx install sr.comp.cli` if you have
+  [`pipx`][pipx] available, or as `pip install sr.comp.cli` if you're happy
+  managing your own virtualenvs.
+
+  [Shell completions][srcomp-cli-completions] are available for `bash`, however
+  setup of these is currently manual.
+
+* Configure read/write access to the upstream compstate hosting.
+
+* Configure read/write access to the various deployments for the compstate. If
+  using [SRComp puppet][srcomp-puppet-overview] this is achieved by adding a
+  suitable SSH public key to the
+  [`modules/compbox/files/srcomp-authorized_keys`][srcomp-authorized_keys] file
+  used in the configuration.
+
+* Test the configuration by running [`srcomp fetch`][srcomp-fetch] on the local
+  compstate.
+
+
 ## Deploying changes
 
 Definition: A _deployment_ is a host server on which the [SRComp HTTP
@@ -122,9 +152,13 @@ $ (cd ./compstate \
 ```
 
 
+[pipx]: https://pipx.pypa.io/
+[srcomp-authorized_keys]: https://github.com/PeterJCLaw/srcomp-puppet/blob/main/modules/compbox/files/srcomp-authorized_keys
+[srcomp-cli-completions]: https://github.com/PeterJCLaw/srcomp-cli?tab=readme-ov-file#usage
 [srcomp-cli-overview]: ./Component-Overview#srcomp-cli
 [srcomp-deploy]: https://srcomp-cli.readthedocs.io/en/latest/commands/deploy.html
 [srcomp-fetch]: https://srcomp-cli.readthedocs.io/en/latest/commands/fetch.html
 [srcomp-http-overview]: ./Component-Overview#srcomp-http
+[srcomp-puppet-overview]: ./Component-Overview#srcomp-puppet
 [srcomp-scorer-overview]: ./Component-Overview#srcomp-scorer
 [srcomp-screens-overview]: ./Component-Overview#srcomp-screens
