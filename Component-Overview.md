@@ -25,6 +25,7 @@ This repository provides a Python API to accessing information about the state o
 It also includes some utilities for operating on compstate repos.
 
 Python clients should submodule this repo and then import it.
+
 ```python
 from srcomp import SRComp
 comp = SRComp('/path/to/compstate')
@@ -64,19 +65,19 @@ A node.js service which polls the HTTP API for changes and issues events based o
 
 This repository contains the following screens:
 
- * The `arena.html` screens go in the four corners of the arena and display the
-   current match information.
- * The `outside.html` screens go around the competition venue and display 4
-   rotating pieces of information: Knockout diagram, Leaderboard, Match Schedule
-   and Scores.
- * The `shepherding.html` screen is used by the shepherds and contains
-   information about the current and upcoming matches so the teams can be
-   located in time. This replaced the previous
-   [srcomp-shepherding.git](https://studentrobotics.org/cgit/srcomp-shepherding.git)
-   in 2015.
- * The `staging.html` screen is used by the shepherds and contains information
-   about the current and upcoming matches so the teams can be placed in the
-   right arenas.
+* The `arena.html` screens go in the four corners of the arena and display the
+  current match information.
+* The `outside.html` screens go around the competition venue and display 4
+  rotating pieces of information: Knockout diagram, Leaderboard, Match Schedule
+  and Scores.
+* The `shepherding.html` screen is used by the shepherds and contains
+  information about the current and upcoming matches so the teams can be
+  located in time. This replaced the previous
+  [srcomp-shepherding.git](https://studentrobotics.org/cgit/srcomp-shepherding.git)
+  in 2015.
+* The `staging.html` screen is used by the shepherds and contains information
+  about the current and upcoming matches so the teams can be placed in the
+  right arenas.
 
 These are implemented using a lightweight [SR JavaScript library](https://github.com/PeterJCLaw/srcomp-screens/tree/main/scripts/srobo.js) which interfaces with the HTTP API.
 
@@ -108,8 +109,9 @@ general public over the competition weekend, there are a number of special web
 pages.
 
 There are two parts to these pages:
- 1. a collection of pages which assume that they sit in the `/comp/` url of the host website
- 2. a replacement for the site's homepage (`/`)
+
+1. a collection of pages which assume that they sit in the `/comp/` url of the host website
+2. a replacement for the site's homepage (`/`)
 
 Both of these are implemented as interactive [AngularJS](https://angularjs.org/)
 single-page applications on top of the HTTP API.

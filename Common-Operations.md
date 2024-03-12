@@ -31,8 +31,9 @@ matches the score sheet.
 
 Note: while the scorer can be run in a mode where it automatically pushes the
 new commit to the `origin` remote, this tends not to be used for a couple of reasons:
- * pushing the changes doesn't deploy them
- * not pushing allows input-checking can occur after commit and before push
+
+* pushing the changes doesn't deploy them
+* not pushing allows input-checking can occur after commit and before push
 
 Once the scores are committed, they can be deployed using [`srcomp
 deploy`](#deploying-changes).
@@ -85,13 +86,17 @@ Adding a delay is done using the `srcomp add-delay` command which takes the path
 to a compstate repo, a duration and (optionally) a time.
 
 For example, the following adds a 90 second delay starting from the current time:
-``` shell
+
+``` console
 $ srcomp add-delay ./compstate 1m30s
 ```
+
 You can also add a delay to the current (in-progress) match slot using:
-``` shell
+
+``` console
 $ srcomp add-delay ./compstate 1m30s "current match"
 ```
+
 The result is a modified compstate ready for the delay to be inspected and
 committed.
 
@@ -101,7 +106,7 @@ Since most delays will need to be added at very short notice, it is typical to
 also want to deploy them immediately. To this end, a convenience wrapper exists
 which adds a delay, commits it and deploys the result:
 
-``` shell
+``` console
 $ srcomp delay ./compstate 90s
 
 # roughly equivalent to:

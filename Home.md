@@ -1,4 +1,3 @@
-
 # SRComp
 
 _SRComp_ is a suite of software for running competition events. It aims to
@@ -6,28 +5,30 @@ record the entire state of the competition in a single place and provide tooling
 for working with that data in a consistent and reproducible manner.
 
 SRComp assumes:
- * that you have a league section and/or a knockout section; if you have both
-   then the league comes first and seeds the knockout
- * that you can generate fair match plan (i.e: who plays who in which match)
-   yourself (though it does provide some tooling to _check_ that a plan is fair)
+
+* that you have a league section and/or a knockout section; if you have both
+  then the league comes first and seeds the knockout
+* that you can generate fair match plan (i.e: who plays who in which match)
+  yourself (though it does provide some tooling to _check_ that a plan is fair)
 
 SRComp includes support for:
- * generating match schedules from match plans, by incorporating both time to
-   reset arenas between matches as well as planned and unexpected delays
- * games with multiple participants, with graceful handling of no-shows and
-   disqualifications
- * normalising per-game scores to allocate league scores and/or determine
-   knockout progression
- * resolving ties
- * concurrent arenas, though with the caveat that games in multiple arenas start
-   at the same time and are of the same length
- * "shepherds"; people who fetch participants before their matches
- * large-screen displays of information for shepherds
- * large-screen displays of information for the audience
- * web pages with information for an external audience
- * web pages with information for competitors
- * real-time updates of the state of the competition, including consistent
-   distributed hosting of the displays and HTTP API
+
+* generating match schedules from match plans, by incorporating both time to
+  reset arenas between matches as well as planned and unexpected delays
+* games with multiple participants, with graceful handling of no-shows and
+  disqualifications
+* normalising per-game scores to allocate league scores and/or determine
+  knockout progression
+* resolving ties
+* concurrent arenas, though with the caveat that games in multiple arenas start
+  at the same time and are of the same length
+* "shepherds"; people who fetch participants before their matches
+* large-screen displays of information for shepherds
+* large-screen displays of information for the audience
+* web pages with information for an external audience
+* web pages with information for competitors
+* real-time updates of the state of the competition, including consistent
+  distributed hosting of the displays and HTTP API
 
 A more complete overview of the project's original requirements is available at
 [competition software](./Competition-Software).
@@ -87,21 +88,22 @@ connection to the venue.
 ### Component summary
 
 The remainder of the SRComp suite builds on top of these two parts:
- * [SRComp scorer][srcomp-scorer-overview] provides a UI for score entry
- * [SRComp CLI][srcomp-cli-overview] provides command line tools for those
-   handling match operations
- * [SRComp puppet][srcomp-puppet-overview] provides deployment of a compbox,
-   which includes:
-    * [SRComp HTTP][srcomp-http-overview] provides the HTTP API as discussed
-      above
-    * [SRComp stream][srcomp-stream-overview] provides an event stream by
-      wrapping the HTTP API with polling
-    * [SRComp screens][srcomp-screens-overview] provides web pages suitable for
-      as in-venue full-screen information displays
- * [SRComp kiosk][srcomp-kiosk-overview] provides deployment of clients
-   (typically Raspberry Pis) pointed at SRComp screens
- * [Website pages][website-pages-overview] provides a mini-site of pages
-   suitable for integrating into an existing public website for the event
+
+* [SRComp scorer][srcomp-scorer-overview] provides a UI for score entry
+* [SRComp CLI][srcomp-cli-overview] provides command line tools for those
+  handling match operations
+* [SRComp puppet][srcomp-puppet-overview] provides deployment of a compbox,
+  which includes:
+  * [SRComp HTTP][srcomp-http-overview] provides the HTTP API as discussed
+    above
+  * [SRComp stream][srcomp-stream-overview] provides an event stream by
+    wrapping the HTTP API with polling
+  * [SRComp screens][srcomp-screens-overview] provides web pages suitable for
+    as in-venue full-screen information displays
+* [SRComp kiosk][srcomp-kiosk-overview] provides deployment of clients
+  (typically Raspberry Pis) pointed at SRComp screens
+* [Website pages][website-pages-overview] provides a mini-site of pages
+  suitable for integrating into an existing public website for the event
 
 An overview of the individual components follow, though their READMEs contain
 more comprehensive summaries.
@@ -133,9 +135,10 @@ legacy server. Note that this only includes configuration for the HTTP API and
 accepting state deployments, but none of the other services.
 
 Details of previous deployments can be found at:
- * [[SR2016-Deployment]]
- * [[SR2017-Deployment]]
- * [[SR2019-Deployment]]
+
+* [[SR2016-Deployment]]
+* [[SR2017-Deployment]]
+* [[SR2019-Deployment]]
 
 [legacy-puppet-srcomp]: https://github.com/srobo/server-puppet/blob/094cd8f1694a54647efbb9840bc0675798b925b5^/modules/sr_site/manifests/srcomp.pp
 [legacy-puppet-comp-api]: https://github.com/srobo/server-puppet/blob/094cd8f1694a54647efbb9840bc0675798b925b5^/modules/www/manifests/comp_api.pp
