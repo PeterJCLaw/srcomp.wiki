@@ -23,6 +23,10 @@ The steps frequently taken are:
 1. Update the dates (`schedule.yaml`), arena info (`arena.yaml`), venue layout
    (`layout.yaml`) & shepherding details (`shepherding.yaml`) and list of teams
    (`teams.yaml`)
+1. Configure CI validation of the compstate. If using GitHub for hosting, the
+   [SRComp Validate Action][srcomp-validate-action] provides a simple generic
+   implementation of both compstate validation as well as running any tests for
+   the scorer/converter implementations you may add.
 1. Commit the result
 
 At this point you'll likely have a compstate which can't be loaded. This is
@@ -34,6 +38,32 @@ primarily intended to validate a complete compstate during a competition so may
 both emit warnings which can be ignored at this stage and also miss other
 things. (For example it doesn't care about the presence of a `deployments.yaml`,
 but you probably do!)
+
+[srcomp-validate-action]: https://github.com/marketplace/actions/srcomp-validate-action
+
+### Configure the repository
+
+Having set up the content of the repository, it is often useful to have a shared
+host for the compstate outside of any deployments. This allows for development
+of the scorer & converter scripts, CI to run against those and as a place for
+the compstate to be archived for posterity.
+
+Typically this hosting setup would be configured:
+
+- To prevent history loss:
+  - disable force-pushes to the default (probably `main`) branch, on GitHub this
+    is handled via a "Branch protection" rule
+  - with rebase & squash merges of published commits/pull requests disallowed
+- With suitable access controls. \
+  For Student Robotics' compstates hosted on GitHub there are three levels
+  configured:
+  - Volunteers: Read
+  - Competition Team: Triage
+  - Compstate Admins: Admin
+- If on GitHub, disable unnecessary repo-adjacent features: wikis, issues & projects
+- If on GitHub, the [SRComp Validate Action][srcomp-validate-action] provides a
+  simple generic implementation of both compstate validation as well as running
+  any tests for the scorer/converter implementations you may add
 
 ## Configure game scoring
 
