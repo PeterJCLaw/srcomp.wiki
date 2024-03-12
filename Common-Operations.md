@@ -106,7 +106,7 @@ Since most delays will need to be added at very short notice, it is typical to
 also want to deploy them immediately. To this end, a convenience wrapper exists
 which adds a delay, commits it and deploys the result:
 
-``` console
+``` shell
 $ srcomp delay ./compstate 90s
 
 # roughly equivalent to:
