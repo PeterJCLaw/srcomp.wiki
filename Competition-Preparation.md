@@ -60,7 +60,10 @@ Typically this hosting setup would be configured:
   - Volunteers: Read
   - Competition Team: Triage
   - Compstate Admins: Admin
-- If on GitHub, disable unnecessary repo-adjacent features: wikis, issues & projects
+- If on GitHub:
+  - disable unnecessary repo-adjacent features: wikis, issues & projects
+  - hide unnecessary repo-homepage features: releases, packages & deployments
+  - tag the repo with useful Topics, typically `compstate` and `srcomp`
 - If on GitHub, the [SRComp Validate Action][srcomp-validate-action] provides a
   simple generic implementation of both compstate validation as well as running
   any tests for the scorer/converter implementations you may add
