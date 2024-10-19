@@ -6,11 +6,19 @@ may be automated, though it has not yet proved to be worth it.
 
 ## Create a compstate
 
-By far the easiest way to create a compstate is to find a recently used one and
-modify it as needed. While this isn't particularly elegant, it generally works
-well.
+In general the [template compstate][template-compstate] is the best starting
+point for a new compstate. While it is possible to create one from scratch by
+hand or to start with another competition's state, the template compstate is
+likely easiest. It has documented placeholder values for all required files as
+well as having configs for useful tooling when working on a compstate.
 
-The steps frequently taken are:
+Regardless of the route taken, a new compstate should always have a separate git
+history than any other. The template compstate is configured as a template
+repository on GitHub, which makes this especially easy.
+
+[template-compstate]: https://github.com/PeterJCLaw/template-compstate
+
+### Creating a compstate from a previous one
 
 1. Find a "good" previous compstate
 1. `git checkout` the earliest commit in that repo which looks fairly complete
