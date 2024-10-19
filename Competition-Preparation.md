@@ -156,6 +156,11 @@ The score sheet should:
 - contain instructions on its use, however if these require more than about 15
   seconds to read they are either too detailed or the score sheet is too
   complicated
+- contain space to record any irregularities observed during the match -- for
+  example this space can be used to record the reason for a disqualification or
+  the justification for a close call. Capturing this in the heat of the moment
+  both encourages clear thinking and aids in resolving any disputes. It can also
+  be used to record the outcome of any disputes.
 
 It should be assumed that the score sheets will be used by match officials who:
 
