@@ -65,6 +65,8 @@ The following steps are needed:
   [`modules/compbox/files/srcomp-authorized_keys`][srcomp-authorized_keys] file
   used in the configuration.
 
+* Clone the relevant compstate repo locally.
+
 * Test the configuration by running [`srcomp fetch`][srcomp-fetch] on the local
   compstate.
 
